@@ -14,7 +14,7 @@ TDD Kata full-stack implementation using Node.js/Express, SQLite, React, Tailwin
 - Jest + Supertest backend tests
 - React SPA with Tailwind CSS
 - AI usage documentation
-- Git-friendly commit history
+
 
 ## Quick start
 
