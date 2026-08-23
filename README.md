@@ -27,10 +27,8 @@ npm start
 ```
 Backend: http://localhost:5000
 
-Admin:
-- Email: `admin@example.com`
-- Password: `Admin@123`
-
+**Demo Admin Account:**
+Use the credentials configured in your local environment.
 ### Frontend
 Open another terminal:
 ```bash
